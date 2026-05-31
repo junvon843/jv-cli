@@ -1,0 +1,25 @@
+[project]
+name = "jv-cli"
+version = "0.1.0"
+description = "jv 个人 CLI 工具库"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pymupdf4llm>=1.27.2.3",
+    "python-docx>=1.2.0",
+    "python-pptx>=1.0.2",
+    "pyyaml>=6.0.3",
+    "tabulate>=0.10.0",
+    "typer>=0.26.3",
+]
+
+[project.scripts]
+jv = "jv_cli.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jv_cli"]
